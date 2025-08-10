@@ -1,0 +1,54 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "quote": "Working with Digital Spaniel has been a breath of fresh air. Their approach and attitude kept me informed and included from the start. Super pleased with the end results too!",
+      "name": "Paul Simon",
+      "title": "Founder, MegaCorp",
+      "img": "/assets/testimonial_face01.png",
+      "rating": 5,
+      "company": "MegaCorp",
+      "date": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "quote": "Advice and support from DigiSpan was second to none. Always willing to help and offer advice and solutions. A very good and rapid understanding of our requirements was key to this.",
+      "name": "Johnny B. Goode",
+      "title": "CEO, Getting Things Done",
+      "img": "/assets/testimonial_face02.png",
+      "rating": 5,
+      "company": "Getting Things Done",
+      "date": "2024-02-20"
+    },
+    {
+      "id": 3,
+      "quote": "We needed a creative and unique brand which could compete against established products. Digital Spaniel delivered in spades and we've seen a huge response to the product launch.",
+      "name": "Mary Jane",
+      "title": "CEO, Design Matters",
+      "img": "/assets/testimonial_face03.png",
+      "rating": 5,
+      "company": "Design Matters",
+      "date": "2024-03-10"
+    },
+    {
+      "id": 4,
+      "quote": "The team's creativity and technical expertise transformed our vision into reality. Outstanding work from start to finish.",
+      "name": "Robert Johnson",
+      "title": "Marketing Director, TechFlow",
+      "img": "/assets/testimonial_face04.png",
+      "rating": 5,
+      "company": "TechFlow",
+      "date": "2024-04-05"
+    },
+    {
+      "id": 5,
+      "quote": "Professional, responsive, and results-driven. Digital Spaniel exceeded our expectations in every aspect of the project.",
+      "name": "Sarah Williams",
+      "title": "Brand Manager, InnovateCorp",
+      "img": "/assets/testimonial_face05.png",
+      "rating": 5,
+      "company": "InnovateCorp",
+      "date": "2024-04-22"
+    }
+  ]
+}
